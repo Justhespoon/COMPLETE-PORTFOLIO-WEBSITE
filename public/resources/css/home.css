@@ -1,5 +1,5 @@
 .home {
-    background-color: #0d1117;
+    background-color: #4e6890;
     z-index: 2;
 }
 
@@ -86,7 +86,7 @@
 }
 
 .content-for-home .social-icons .s-icon:hover a {
-    color: dodgerblue;
+    color: rgb(116, 127, 137);
 }
 
 .side-nav {
@@ -100,7 +100,7 @@
     position: relative;
     display: block;
     border: none;
-    color: #222222;
+    color: #e71414;
     font-weight: bolder;
     margin: 10px 0;
     width: 50px;
@@ -128,7 +128,7 @@
     transform: translate(-100%, -50%);
     width: 100vw;
     opacity: 0;
-    color: #cccccc;
+    color: #ffffff;
     text-align: right;
     visibility: hidden;
     border-radius: 500px;
